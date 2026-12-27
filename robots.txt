@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alirezaa19971376-cyber.github.io/sitemap.xml
